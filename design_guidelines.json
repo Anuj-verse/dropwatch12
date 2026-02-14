@@ -1,0 +1,156 @@
+{
+  "brand_name": "DropWatch",
+  "design_philosophy": {
+    "identity": "The Anti-AI Designer (E1)",
+    "core_principles": [
+      "Fusion over Imitation: Mix Fintech precision with E-commerce vibrancy.",
+      "Emotion First: Evoke the thrill of 'Saving Money' and the confidence of 'Smart Data'.",
+      "Content is King: Data is the hero. Prices must be big, bold, and clear.",
+      "Density with Breath: High-density data grids for the dashboard, but airy bento grids for marketing."
+    ],
+    "hall_of_shame": [
+      "No generic 'SaaS Blue' as primary.",
+      "No 'Inter' for headings.",
+      "No symmetrical, boring 3-column pricing tables.",
+      "No 'purple/teal' gradients."
+    ]
+  },
+  "typography": {
+    "font_family": {
+      "headings": "Outfit, sans-serif",
+      "body": "Plus Jakarta Sans, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "scale": {
+      "h1": "text-5xl md:text-7xl font-bold tracking-tight",
+      "h2": "text-4xl md:text-5xl font-semibold tracking-tight",
+      "h3": "text-2xl md:text-3xl font-semibold",
+      "body": "text-base leading-relaxed",
+      "small": "text-sm font-medium tracking-wide"
+    },
+    "usage_rules": "Use 'Outfit' for all headings and price numerals. Use 'Plus Jakarta Sans' for UI text, labels, and descriptions. Use 'JetBrains Mono' for product IDs or technical data."
+  },
+  "colors": {
+    "theme_strategy": "The Performance Pro (Savings Edition)",
+    "palette": {
+      "primary": {
+        "name": "Electric Emerald",
+        "hex": "#10B981",
+        "tailwind": "bg-emerald-500",
+        "usage": "Primary CTAs, 'Price Drop' indicators, Savings amounts."
+      },
+      "secondary": {
+        "name": "Deep Indigo",
+        "hex": "#4338ca",
+        "tailwind": "bg-indigo-700",
+        "usage": "Trust indicators, headers, 'Track' active states."
+      },
+      "accent": {
+        "name": "Alert Red",
+        "hex": "#EF4444",
+        "tailwind": "bg-red-500",
+        "usage": "Price increase alerts, 'Out of Stock' badges."
+      },
+      "background": {
+        "light": "#FFFFFF",
+        "dark": "#09090B",
+        "subtle_light": "#F8FAFC",
+        "subtle_dark": "#18181B"
+      },
+      "text": {
+        "main_light": "#0F172A",
+        "muted_light": "#64748B",
+        "main_dark": "#F8FAFC",
+        "muted_dark": "#94A3B8"
+      }
+    },
+    "gradients": {
+      "hero_glow": "bg-gradient-to-tr from-emerald-500/20 via-indigo-500/10 to-transparent"
+    }
+  },
+  "layout_strategies": {
+    "marketing": {
+      "type": "Bento Grid (Mode A)",
+      "grid_cols": "grid-cols-1 md:grid-cols-12",
+      "gap": "gap-8",
+      "features": [
+        "Asymmetric layouts for features.",
+        "Large typography mixed with product cutouts.",
+        "Floating price tags as decorative elements."
+      ]
+    },
+    "dashboard": {
+      "type": "High Density Grid (Mode B)",
+      "grid_cols": "grid-cols-1 md:grid-cols-4 lg:grid-cols-12",
+      "gap": "gap-4",
+      "features": [
+        "Dense product lists.",
+        "Sidebar navigation (collapsible).",
+        "Sticky headers for comparison tables."
+      ]
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "rounded-full px-8 py-3 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold transition-all shadow-[0_4px_14px_0_rgba(16,185,129,0.39)] hover:shadow-[0_6px_20px_rgba(16,185,129,0.23)] hover:-translate-y-1",
+      "secondary": "rounded-full px-8 py-3 bg-white text-slate-900 border border-slate-200 hover:bg-slate-50 font-medium transition-all"
+    },
+    "cards": {
+      "feature": "bg-white dark:bg-zinc-900 border border-slate-100 dark:border-zinc-800 rounded-2xl p-8 hover:shadow-xl hover:shadow-indigo-500/5 transition-all duration-300 group",
+      "product": "bg-white dark:bg-zinc-900 rounded-xl overflow-hidden border border-slate-200 dark:border-zinc-800 hover:border-emerald-500/50 transition-colors"
+    },
+    "inputs": {
+      "search": "h-12 rounded-xl border-slate-200 bg-slate-50 focus:bg-white focus:ring-2 focus:ring-emerald-500/20 transition-all text-lg"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": "backdrop-blur-xl bg-white/70 dark:bg-black/70 border-b border-white/20",
+    "shadows": "shadow-sm hover:shadow-md transition-shadow",
+    "borders": "border border-slate-200 dark:border-zinc-800",
+    "radius": "rounded-xl"
+  },
+  "image_assets": {
+    "hero_product": {
+      "url": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "alt": "Red Nike Sneaker Floating",
+      "usage": "Hero section floating element with dynamic price tag tooltip."
+    },
+    "feature_smartwatch": {
+      "url": "https://images.unsplash.com/photo-1719075596884-2020f827a8dd?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "alt": "Smartwatch on Table",
+      "usage": "Tracking feature section."
+    },
+    "feature_headphones": {
+      "url": "https://images.unsplash.com/photo-1738920424218-3d28b951740a?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "alt": "Modern Earbuds",
+      "usage": "Alerts feature section."
+    },
+    "tech_lines": {
+      "url": "https://images.unsplash.com/photo-1625666465047-85d61be99cb8?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "alt": "Abstract Tech",
+      "usage": "Background subtle texture for 'How it works' section."
+    }
+  },
+  "technical_requirements": {
+    "icons": "Use 'lucide-react' for UI icons (Search, Bell, TrendingUp, DollarSign).",
+    "charts": "Use 'recharts' for Price History graphs (AreaChart with gradient).",
+    "animations": "Use 'framer-motion' for complex interactions if available, otherwise 'tailwindcss-animate'.",
+    "toasts": "Use 'sonner' for alerts."
+  },
+  "universal_guidelines": [
+    "Do NOT use 'Inter' for Headings.",
+    "Do NOT use generic SaaS blue gradients.",
+    "Ensure 3:1 contrast for all text.",
+    "Use 'data-testid' for all interactive elements.",
+    "Mobile images must be max-h-[80vh].",
+    "Use 'Outfit' font for all currency and numbers.",
+    "Dashboard must be high-density but legible."
+  ],
+  "instructions_to_main_agent": [
+    "Install 'framer-motion', '@fontsource/outfit', '@fontsource/plus-jakarta-sans', '@fontsource/jetbrains-mono' immediately.",
+    "Update 'tailwind.config.js' to include the new colors and fonts.",
+    "Create a 'Layout' component that handles the Navbar and Sidebar logic.",
+    "Use the provided image URLs for the Landing Page and Dummy Data.",
+    "Implement a 'ThemeToggle' (Light/Dark) in the Navbar."
+  ]
+}
